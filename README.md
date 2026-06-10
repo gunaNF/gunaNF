@@ -36,6 +36,7 @@ Seorang *backend developer* muda yang lagi hobi ngoprek arsitektur sistem dan da
   <img src="https://img.shields.io/badge/Zorin_OS-0CC1F3?style=for-the-badge&logo=ZorinOS&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=Insomnia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
 </div>
 
 ---
